@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.2.0](https://github.com/unified-systems-com/identity-core-tap/compare/v0.1.9...v0.2.0) (2026-11-29)
+
+
+### ⚠ BREAKING CHANGES
+
+* needs TAP >= 0.6.0; a database holding the pre-reset chain must be reloaded.
+
+### Features
+
+* reset to one 0001_baseline at the TAP 0.6.0 floor ([f909d64](https://github.com/unified-systems-com/identity-core-tap/commit/f909d6455c28c1f54a49e9323b082c7e4968e925))
+
 ## [0.1.9](https://github.com/unified-systems-com/identity-core-tap/compare/v0.1.8...v0.1.9) (2026-11-25)
 
 
