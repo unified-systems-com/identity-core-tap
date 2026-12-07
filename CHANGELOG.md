@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.2.1](https://github.com/unified-systems-com/identity-core-tap/compare/v0.2.0...v0.2.1) (2026-12-07)
+
+
+### Bug Fixes
+
+* raise the tap floor to v0.7.1 (tap[#1760](https://github.com/unified-systems-com/identity-core-tap/issues/1760)) ([2e2eef4](https://github.com/unified-systems-com/identity-core-tap/commit/2e2eef4209465111290ebbb896ff9e91b0192dcc))
+* raise the tap floor to v0.7.1 (tap[#1760](https://github.com/unified-systems-com/identity-core-tap/issues/1760)) ([b33d911](https://github.com/unified-systems-com/identity-core-tap/commit/b33d911c6ef52814feeca9632517c53f8e545aef))
+
 ## [0.2.0](https://github.com/unified-systems-com/identity-core-tap/compare/v0.1.9...v0.2.0) (2026-11-29)
 
 
