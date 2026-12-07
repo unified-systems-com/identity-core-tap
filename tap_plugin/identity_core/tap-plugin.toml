@@ -1,6 +1,6 @@
 manifest_version = "0"
 plugin_version = "0.2.0" # x-release-please-version
-requires_tap = ">=0.6.0"  # the 0.6.0 reset: 0001_baseline depends on tap_grid 0001_baseline (COMPAT_FLOOR)
+requires_tap = ">=0.7.1"  # the boot-record identity block (tap#1759) and the fleet floor (tap#1760); 0001_baseline still depends on tap_grid 0001_baseline (COMPAT_FLOOR)
 slug = "identity_core"
 name = "TAP Identity Core"
 description = "Cross-cutting federated-identity vocabulary substrate — the OIDC issuer convergence node + issuer identity primitives. Library plugin: no collector. Owns two generic edges with wildcard sources (TRUSTS_ISSUER, HELD_BY_HUMAN) so any principal can trust an issuer, and any account can resolve to one human, without the substrate depending upward. Also the people vocabulary: human, team, and the BELONGS_TO_TEAM and LEADS_TEAM edges."
@@ -31,7 +31,7 @@ USES_EMAIL_ADDRESS__identity_core = "edges/USES_EMAIL_ADDRESS.edge.json"
 [[boot.records]]
 name = "ci"
 description = "RESERVED NAME (req-boot-bootstrap-ci-record): the stack this plugin's own tests run in — depends_on closure + self, offline, credential-free. The consumer flips self to editable."
-sha256 = "823d852e5ec3c372db5bff405bc6902c74becc70bbfce4223898e560c0274b00"
+sha256 = "aff2516a4a3d2ccc4a6aa1624bf0e1262842feae4922abeac734b0d427cb8680"
 
 [grift]
 dimension = "grift/dimension.grift.json"
