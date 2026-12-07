@@ -31,7 +31,7 @@ USES_EMAIL_ADDRESS__identity_core = "edges/USES_EMAIL_ADDRESS.edge.json"
 [[boot.records]]
 name = "ci"
 description = "RESERVED NAME (req-boot-bootstrap-ci-record): the stack this plugin's own tests run in — depends_on closure + self, offline, credential-free. The consumer flips self to editable."
-sha256 = "aff2516a4a3d2ccc4a6aa1624bf0e1262842feae4922abeac734b0d427cb8680"
+sha256 = "2bb60d0f7e461818be14220d5ad5e5de4dd2f2f337df1eadae28578874fd66dc"
 
 [grift]
 dimension = "grift/dimension.grift.json"
