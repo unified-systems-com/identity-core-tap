@@ -14,5 +14,7 @@
         "description": "How the account was tied to the person, in one phrase (for example \"operator seed\", \"HR employee id\", \"Okta immutable id\"). Blank means not recorded, not unmatched."
       }
     }
-  }
+  },
+  "at_most_one_live_per_source": false
 }
+
