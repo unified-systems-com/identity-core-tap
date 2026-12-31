@@ -1,5 +1,5 @@
 manifest_version = "0"
-plugin_version = "0.2.1" # x-release-please-version
+plugin_version = "0.3.0" # x-release-please-version
 requires_tap = ">=0.10.0-rc.1"  # tap 0.10 is a breaking release: it boots fresh grids only, and it requires install.offline in boot records and at_most_one_live_per_source on edge types (unified-systems-com/tap#1760)
 slug = "identity_core"
 name = "TAP Identity Core"
@@ -31,7 +31,7 @@ USES_EMAIL_ADDRESS__identity_core = "edges/USES_EMAIL_ADDRESS.edge.json"
 [[boot.records]]
 name = "ci"
 description = "RESERVED NAME (req-boot-bootstrap-ci-record): the stack this plugin's own tests run in — depends_on closure + self, offline, credential-free. The consumer flips self to editable."
-sha256 = "a14f7601f1ba7ad19a7935f68eefffaccefb3da5a83e6a2867de829b09762c25"
+sha256 = "0936951a2ad33e3e7751363826f801a4dac20435dda7956150117d10b039aa92"
 
 [grift]
 dimension = "grift/dimension.grift.json"
