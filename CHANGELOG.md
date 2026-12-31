@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.3.0](https://github.com/unified-systems-com/identity-core-tap/compare/v0.2.1...v0.3.0) (2026-12-31)
+
+
+### ⚠ BREAKING CHANGES
+
+* requires tap 0.10; tap 0.9 and earlier are no longer supported.
+
+### Bug Fixes
+
+* run on tap 0.10 ([65d89de](https://github.com/unified-systems-com/identity-core-tap/commit/65d89de3dc9e41b1ab0c99432794a6581ca11ea5))
+
 ## [0.2.1](https://github.com/unified-systems-com/identity-core-tap/compare/v0.2.0...v0.2.1) (2026-12-07)
 
 
